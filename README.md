@@ -52,6 +52,16 @@ I enjoy problem-solving, hands-on learning, building real-world projects, and co
 
 ---
 
+<!--## 👋 Meet My Developer Avatar-->
+
+<p align="center">
+  <img
+    src="./developer-wink.gif"
+    width="280"
+    alt="Animated developer character smiling and winking"
+  />
+</p>
+
 <!-- ================= TECH STACK ================= -->
 
 **☁️ Cloud & DevOps**
