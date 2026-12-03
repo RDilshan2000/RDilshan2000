@@ -64,7 +64,11 @@ I enjoy problem-solving, hands-on learning, building real-world projects, and co
 <!--## 🏆 GitHub Trophies-->
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=RDilshan2000&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=1" alt="GitHub trophies" />
+  <img
+    src="./profile/trophy.svg"
+    width="50%"
+    alt="Ramesh Dilshan GitHub Trophies"
+  />
 </p>
 
 ---
