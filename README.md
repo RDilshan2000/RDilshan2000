@@ -84,9 +84,6 @@ I enjoy problem-solving, hands-on learning, building real-world projects, and co
 
 ## 📈 GitHub Activity Graph
 
-
-## 📈 GitHub Activity Graph
-
 <p align="center">
   <img
     src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=RDilshan2000&theme=tokyo-night&hide_border=true&area=true"
