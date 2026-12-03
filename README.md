@@ -90,12 +90,11 @@ AI/ML · LLM Concepts · AI Agents · AI Integration
 <p align="center">
   <img
     src="./profile/trophy.svg"
-    width="50%"
+    width="80%"
     alt="Ramesh Dilshan GitHub Trophies"
   />
 </p>
 
----
 
 <!-- ================= GITHUB STATISTICS ================= -->
 
@@ -122,7 +121,6 @@ AI/ML · LLM Concepts · AI Agents · AI Integration
   />
 </p>
 
----
 
 <!-- ================= ACTIVITY GRAPH ================= -->
 
@@ -134,7 +132,6 @@ AI/ML · LLM Concepts · AI Agents · AI Integration
   />
 </p>
 
----
 
 <!-- ================= METRICS DASHBOARD ================= -->
 
