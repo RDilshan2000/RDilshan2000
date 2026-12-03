@@ -37,7 +37,6 @@
   />
 </p>
 
----
 
 <!-- ================= ABOUT ME ================= -->
 
@@ -50,17 +49,6 @@ I enjoy problem-solving, hands-on learning, building real-world projects, and co
 - 🤝 Interested in open-source collaboration
 - 🎯 Aspiring to become a Multi-skilled Technology Professional
 
----
-
-<!--## 👋 Meet My Developer Avatar-->
-
-<p align="center">
-  <img
-    src="./developer-wink.gif"
-    width="280"
-    alt="Animated developer character smiling and winking"
-  />
-</p>
 
 <!-- ================= TECH STACK ================= -->
 
@@ -88,7 +76,6 @@ AI/ML · LLM Concepts · AI Agents · AI Integration
   />
 </p>
 
----
 
 <!-- ================= CURRENT LEARNING ================= -->
 
@@ -159,7 +146,6 @@ AI/ML · LLM Concepts · AI Agents · AI Integration
   />
 </p>
 
----
 
 <!-- ================= CONTRIBUTION SNAKE ================= -->
 
@@ -171,7 +157,6 @@ AI/ML · LLM Concepts · AI Agents · AI Integration
   />
 </p>
 
----
 
 <!-- ================= PAC-MAN ================= -->
 
@@ -193,7 +178,6 @@ AI/ML · LLM Concepts · AI Agents · AI Integration
   </picture>
 </p>
 
----
 
 <!-- ================= 3D CONTRIBUTIONS ================= -->
 
@@ -204,23 +188,25 @@ AI/ML · LLM Concepts · AI Agents · AI Integration
     alt="3D GitHub contribution graph"
   />
 </p>
-
----
-
-<!-- ================= DEVELOPER TERMINAL ================= -->
+<!--## 👋 Meet My Developer Avatar
 
 <p align="center">
   <img
+    src="./developer-wink.gif"
+    width="280"
+    alt="Animated developer character smiling and winking"
+  />
+</p>
+<p align="center">-->
+<!-- ================= DEVELOPER TERMINAL ================= -->
+ <img
     src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&pause=1300&color=38BDF8&center=true&vCenter=true&width=850&height=140&lines=ramesh%40github%3A~%24+whoami;Ramesh+Dilshan;ramesh%40github%3A~%24+focus;AI%2FML+%7C+AWS+%7C+Terraform+%7C+Docker;ramesh%40github%3A~%24+status;Learning.+Building.+Improving."
     width="80%"
     alt="Animated developer terminal"
   />
 </p>
 
----
-
 <!-- ================= CONNECT WITH ME ================= -->
-
 <p align="center">
   <a href="https://www.linkedin.com/in/ramesh-dilshan-/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
@@ -236,7 +222,6 @@ AI/ML · LLM Concepts · AI Agents · AI Integration
   📱 <strong>Phone:</strong> ########
 </p>
 
----
 
 <p align="center">
   <strong>Learn Continuously. Build Practically. Solve Problems. Share Knowledge.</strong>
