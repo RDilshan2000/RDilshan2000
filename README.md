@@ -1,153 +1,45 @@
 👋 Hello, I'm Ramesh Dilshan!
-<p align="center">
-  <img src="./banner.png" alt="Ramesh Dilshan - AI, Cloud, DevOps and Cybersecurity" width="100%" />
-</p><p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=900&lines=AI+Explorer;Cloud+%26+DevOps+Engineer;Full-Stack+Developer;Cybersecurity+Enthusiast" alt="Typing introduction" />
-</p><p align="center">
-  <strong>BSc (Hons) Computer Science Undergraduate</strong>
-</p><p align="center">
-  <a href="https://www.linkedin.com/in/ramesh-dilshan-/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:rameshdil2000@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p>👨‍💻 About Me
-I'm a Computer Science undergraduate passionate about exploring modern technologies and building practical solutions.
+<p align="center"> <img src="./banner.png" alt="Ramesh Dilshan - AI, Cloud, DevOps and Cybersecurity" width="100%" /> </p><p align="center"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=900&lines=AI+Explorer;Cloud+%26+DevOps+Engineer;Full-Stack+Developer;Cybersecurity+Enthusiast" alt="Typing introduction" /> </p><p align="center"> <strong>BSc (Hons) Computer Science Undergraduate</strong> </p><p align="center"> <a href="https://www.linkedin.com/in/ramesh-dilshan-/"> <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /> </a> <a href="mailto:rameshdil2000@gmail.com"> <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /> </a> </p><p align="center"> <img src="https://komarev.com/ghpvc/?username=RDilshan2000&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile views" /> </p>
+👨‍💻 About Me
+I'm a Computer Science undergraduate interested in building practical solutions and exploring modern technologies across Artificial Intelligence, Cloud Computing, DevOps, Software Development, and Cybersecurity.
 
-My programming journey started at university. Since then, I have been continuously developing my technical knowledge through hands-on projects, experimentation, and self-learning.
+I enjoy problem-solving, hands-on learning, building real-world projects, and continuously improving my technical skills. I'm also looking forward to contributing to open-source projects.
 
-My interests include Artificial Intelligence, Cloud Computing, DevOps, Full-Stack Development, and Cybersecurity.
+🎓 BSc (Hons) in Computer Science
+🌱 Focused on continuous learning and practical experience
+🤝 Interested in open-source collaboration
+🎯 Aspiring to become a Multi-skilled Technology Professional
 
-I enjoy solving problems, building real-world projects, gaining hands-on experience, and continuously improving my skills.
-- 🎓 BSc (Hons) in Computer Science
-- 🤖 Interested in Artificial Intelligence and Machine Learning
-- ☁️ Exploring Cloud Computing and DevOps Engineering
-- 🔐 Interested in Cybersecurity and Security Monitoring
-- 💻 Building practical software projects
-- 🌱 Committed to continuous learning
-- 🤝 Looking forward to contributing to Open Source
-- 🎯 Aspiring to become a Multi-skilled Technology Professional
-🛠️ Technical Skills & Technologies
+🛠️ Tech Stack
+
 ☁️ Cloud & DevOps
-- AWS Fundamentals
-- Terraform (HCL)
-- Docker
-- Kubernetes
-- Helm
-- CI/CD Workflows
-- Infrastructure Automation
-- Configuration Management
-💻 Programming & Development
-- Python (Basic)
-- TypeScript
-- Dart
-- Flutter
-- React
-- Node.js
-- REST APIs
-🖥️ Systems & Version Control
-- Linux Administration
-- Windows Administration (Basic)
-- Networking Fundamentals
-- Git
-- GitHub
-🔐 Cybersecurity
-- Vulnerability Assessment
-- Security Monitoring
-- Log Analysis
-- Threat Detection
-- Security Hardening
-- Secret Scanning
-- Identity and Access Management (IAM)
-- Role-Based Access Control (RBAC)
+
+💻 Development
+
+🔐 Cybersecurity & Systems
+
 🤖 AI & Emerging Technologies
-- AI/ML Fundamentals (Learning)
-- Large Language Model (LLM) Concepts
-- AI Agents
-- AI Integration
-- Google Gemini API
-⚡ Technology Stack
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=aws,terraform,docker,kubernetes,python,ts,dart,flutter,react,nodejs,linux,git,github&perline=7" alt="Technology stack" />
-</p>🎯 Current Learning Focus
-I'm currently focusing on strengthening my practical knowledge in:
-- 🤖 Artificial Intelligence & Machine Learning
-- ☁️ Amazon Web Services (AWS)
-- 🏗️ Infrastructure as Code with Terraform
-- 🐳 Containerization with Docker
-- ☸️ Container Orchestration with Kubernetes
-- 🐍 Python Programming
-🚀 Featured Projects
-1. SOCWatch – Wazuh SOC Lab
 
-Type: Learning Project
+<p align="center"> <img src="https://skillicons.dev/icons?i=aws,terraform,docker,kubernetes,python,ts,dart,flutter,react,nodejs,linux,git,github&perline=7" alt="Technology icons" /> </p>
+🎯 Currently Learning
+AI / ML · AWS · Terraform · Docker · Kubernetes · Python
 
-A hands-on learning project exploring Security Operations Center (SOC) concepts and Wazuh-based security monitoring.
-
-Focus Areas:
-- Security monitoring
-- Log analysis
-- Threat detection
-- SOC concepts
-2. CloudPath – DevOps
-
-Type: Learning Project
-
-A practical learning project focused on exploring Cloud Computing and DevOps concepts.
-3. GoviMaga – Mobile Application
-
-Type: University Group Project
-
-A mobile application designed to support farmers by providing useful agricultural information and services.
-
-My Contribution – AI Chatbot Development:
-- Developed the chatbot user interface using Flutter and Dart.
-- Worked on chatbot backend functionality.
-- Integrated the Google Gemini API.
-- Contributed to AI-powered conversational features.
-Technologies: Flutter · Dart · Google Gemini API
-4. Shopping Mall
-
-Type: Learning Project
-
-A practical learning project exploring shopping and e-commerce application development.
-🌍 Forked & Collaborative Work
-DevOps AWS
-View Upstream Repository
-
-Type: Forked Learning Repository
-
-Exploring AWS and DevOps concepts through a fork of the original repository.
-LatteLane
-View Collaborative Repository
-
-Type: Collaborative Group Project
-
-A collaborative software development project.
+🏆 GitHub Trophies
+<p align="center"> <img src="https://github-profile-trophy.vercel.app/?username=RDilshan2000&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=1" alt="GitHub trophies" /> </p>
 📊 GitHub Statistics
-<p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=RDilshan2000&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RDilshan2000&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-</p><p align="center">
-  <img src="https://streak-stats.demolab.com?user=RDilshan2000&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
-</p>📈 Contribution Activity
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=RDilshan2000&theme=tokyo-night&hide_border=true" alt="GitHub activity graph" />
-</p>🐍 Contribution Snake
-<p align="center">
-  <img src="https://raw.githubusercontent.com/RDilshan2000/RDilshan2000/output/github-contribution-grid-snake.svg" alt="GitHub contribution snake animation" />
-</p>🤝 Connect With Me
-<p align="center">
-  <a href="https://www.linkedin.com/in/ramesh-dilshan-/">
-    <img src="https://img.shields.io/badge/LinkedIn-Ramesh_Dilshan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:rameshdil2000@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-</p>💡 My Philosophy
-<p align="center">
-  <strong>Learn Continuously. Build Practically. Solve Problems. Share Knowledge.</strong>
-</p><p align="center">
-  ⭐ Thanks for visiting my GitHub profile!
-</p>
+<p align="center"> <img src="https://github-readme-stats.vercel.app/api?username=RDilshan2000&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true" height="180" alt="GitHub statistics" /> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RDilshan2000&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" height="180" alt="Top languages" /> </p><p align="center"> <img src="https://streak-stats.demolab.com?user=RDilshan2000&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" /> </p>
+📈 GitHub Activity Graph
+<p align="center"> <img src="https://github-readme-activity-graph.vercel.app/graph?username=RDilshan2000&theme=tokyo-night&hide_border=true" width="100%" alt="GitHub activity graph" /> </p>
+📌 GitHub Metrics Dashboard
+<p align="center"> <img src="./github-metrics.svg" alt="GitHub metrics dashboard" /> </p>
+🐍 Contribution Snake
+<p align="center"> <img src="https://raw.githubusercontent.com/RDilshan2000/RDilshan2000/output/github-contribution-grid-snake.svg" alt="GitHub contribution snake animation" /> </p>
+👾 Pac-Man Contribution Graph
+<p align="center"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RDilshan2000/RDilshan2000/output/pacman-contribution-graph-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/RDilshan2000/RDilshan2000/output/pacman-contribution-graph.svg" /> <img src="https://raw.githubusercontent.com/RDilshan2000/RDilshan2000/output/pacman-contribution-graph.svg" alt="Pac-Man contribution graph" width="100%" /> </picture> </p>
+🌌 3D Contribution Graph
+<p align="center"> <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D GitHub contribution graph" /> </p>
+💻 Developer Terminal
+<p align="center"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&pause=1300&color=38BDF8&center=true&vCenter=true&width=850&lines=ramesh%40github%3A~%24+whoami;Ramesh+Dilshan;ramesh%40github%3A~%24+focus;AI%2FML+%7C+AWS+%7C+Terraform+%7C+Docker;ramesh%40github%3A~%24+status;Learning.+Building.+Improving." alt="Animated developer terminal" /> </p>
+🤝 Connect With Me
+<p align="center"> <a href="https://www.linkedin.com/in/ramesh-dilshan-/"> <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /> </a> <a href="mailto:rameshdil2000@gmail.com"> <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /> </a> </p><p align="center"> 🌐 <strong>Portfolio:</strong> ######## &nbsp; | &nbsp; 📱 <strong>Phone:</strong> ######## </p>
+<p align="center"> <strong>Learn Continuously. Build Practically. Solve Problems. Share Knowledge.</strong> </p><p align="center"> ⭐ Thanks for visiting my GitHub profile! </p>
