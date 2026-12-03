@@ -118,9 +118,19 @@ I enjoy problem-solving, hands-on learning, building real-world projects, and co
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RDilshan2000/RDilshan2000/output/pacman-contribution-graph-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/RDilshan2000/RDilshan2000/output/pacman-contribution-graph.svg" />
-    <img src="https://raw.githubusercontent.com/RDilshan2000/RDilshan2000/output/pacman-contribution-graph.svg" width="100%" alt="Pac-Man contribution graph" />
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/RDilshan2000/RDilshan2000/pacman-output/pacman-contribution-graph-dark.svg"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/RDilshan2000/RDilshan2000/pacman-output/pacman-contribution-graph.svg"
+    />
+    <img
+      src="https://raw.githubusercontent.com/RDilshan2000/RDilshan2000/pacman-output/pacman-contribution-graph.svg"
+      width="100%"
+      alt="Ramesh Dilshan Pac-Man Contribution Graph"
+    />
   </picture>
 </p>
 
