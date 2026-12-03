@@ -11,7 +11,7 @@
 
 <p align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=900&lines=AI+Explorer;Cloud+%26+DevOps+Engineer;Full-Stack+Developer;Cybersecurity+Enthusiast"
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=900&lines=AI+Explorer;Cloud+%26+DevOps+Explorer;Full-Stack+Developer;Cybersecurity+Enthusiast"
     width="70%"
     alt="Typing introduction"
   />
