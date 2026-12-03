@@ -99,7 +99,7 @@ I enjoy problem-solving, hands-on learning, building real-world projects, and co
 <p align="center">
   <img
     src="./github-metrics.svg"
-    width="50%"
+    width="30%"
     alt="GitHub Metrics Dashboard"
   />
 </p>
