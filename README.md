@@ -61,7 +61,7 @@ I enjoy problem-solving, hands-on learning, building real-world projects, and co
 
 ---
 
-## 🏆 GitHub Trophies
+<!--## 🏆 GitHub Trophies-->
 
 <p align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=RDilshan2000&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=1" alt="GitHub profile trophies" />
@@ -69,7 +69,7 @@ I enjoy problem-solving, hands-on learning, building real-world projects, and co
 
 ---
 
-## 📊 GitHub Statistics
+<!--## 📊 GitHub Statistics-->
 
 <p align="center">
   <img src="./profile/stats.svg" height="180" alt="GitHub statistics" />
@@ -82,7 +82,7 @@ I enjoy problem-solving, hands-on learning, building real-world projects, and co
 
 ---
 
-## 📈 GitHub Activity Graph
+<!--## 📈 GitHub Activity Graph-->
 
 <p align="center">
   <img
@@ -94,7 +94,7 @@ I enjoy problem-solving, hands-on learning, building real-world projects, and co
 
 ---
 
-## 📌 GitHub Metrics Dashboard
+<!--## 📌 GitHub Metrics Dashboard-->
 
 <p align="center">
   <img
@@ -106,7 +106,7 @@ I enjoy problem-solving, hands-on learning, building real-world projects, and co
 
 ---
 
-## 🐍 Contribution Snake
+<!--## 🐍 Contribution Snake-->
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/RDilshan2000/RDilshan2000/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub contribution snake animation" />
@@ -114,7 +114,7 @@ I enjoy problem-solving, hands-on learning, building real-world projects, and co
 
 ---
 
-## 👾 Pac-Man Contribution Graph
+<!--## 👾 Pac-Man Contribution Graph-->
 
 <p align="center">
   <picture>
@@ -136,15 +136,20 @@ I enjoy problem-solving, hands-on learning, building real-world projects, and co
 
 ---
 
-## 🌌 3D Contribution Graph
+
+<!--## 🌌 3D Contribution Graph-->
 
 <p align="center">
-  <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D GitHub contribution graph" />
+  <img
+    src="./profile-3d-contrib/profile-night-rainbow.svg"
+    width="50%"
+    alt="3D GitHub contribution graph"
+  />
 </p>
 
 ---
 
-## 💻 Developer Terminal
+<!--## 💻 Developer Terminal-->
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&pause=1300&color=38BDF8&center=true&vCenter=true&width=850&lines=ramesh%40github%3A~%24+whoami;Ramesh+Dilshan;ramesh%40github%3A~%24+focus;AI%2FML+%7C+AWS+%7C+Terraform+%7C+Docker;ramesh%40github%3A~%24+status;Learning.+Building.+Improving." alt="Animated developer terminal" />
@@ -152,7 +157,7 @@ I enjoy problem-solving, hands-on learning, building real-world projects, and co
 
 ---
 
-## 🤝 Connect With Me
+<!--## 🤝 Connect With Me-->
 
 <p align="center">
   <a href="https://www.linkedin.com/in/ramesh-dilshan-/">
